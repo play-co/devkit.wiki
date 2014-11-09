@@ -1,6 +1,6 @@
 ### OS X
 
-DevKit requires that you install few dependencies first:
+DevKit requires that you install a few dependencies first:
 
  * [node.js](http://nodejs.org/) v10 or higher
  * [git](http://git-scm.com/)
