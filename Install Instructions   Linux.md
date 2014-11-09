@@ -2,7 +2,7 @@ Note: these instructions were created using a fresh install of Ubuntu 14.04.1 on
 
 ### Linux
 
-DevKit requires that you install few dependencies first:
+DevKit requires that you install a few dependencies first:
 
  * [node.js](http://nodejs.org/) v10 or higher
  * [git](http://git-scm.com/)
