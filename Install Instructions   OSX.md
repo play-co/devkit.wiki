@@ -24,7 +24,7 @@ Building games for iOS or Android requires installing the corresponding SDKs:
 NOTE: please ensure the apache build tools and ant are available in your path so
 DevKit can find them when trying to build!
 
-### Getting Started
+### Installing Devkit
 
 Now, install devkit. NOTE: You may run into some weird errors if you don't own your
 global `node_modules` folder.
