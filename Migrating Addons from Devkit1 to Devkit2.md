@@ -95,17 +95,18 @@ import accelerometer.util.shakedetect;
 
 ### Package.json
 
-    {
-      "name": "devkit-accelerometer",
-      "version": "0.0.1",
-      "devkit": {
-        "clientPaths": {
-          "accelerometer": "js/accelerometer"
-        },
-        "extensions": {
-          "android": "android",
-          "ios": "ios"
-        }
-      }
+```json
+{
+  "name": "devkit-accelerometer",
+  "version": "0.0.1",
+  "devkit": {
+    "clientPaths": {
+      "accelerometer": "js/accelerometer"
+    },
+    "extensions": {
+      "android": "android",
+      "ios": "ios"
     }
-
+  }
+}
+```
