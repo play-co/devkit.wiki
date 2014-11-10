@@ -73,7 +73,7 @@ import plugins.accelerometer.ShakeDetect;
 #### Devkit 2
 ##### New Usage:
 
-```
+```javascript
 import accelerometer;
 import accelerometer.util.shakedetect;
 ```
