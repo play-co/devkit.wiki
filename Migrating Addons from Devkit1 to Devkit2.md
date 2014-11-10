@@ -52,7 +52,8 @@ Include a short test application and any necessary install instructions (for exa
 
 #### Devkit 1
 ##### Original Usage:
-```
+
+```javascript
 import plugins.accelerometer.accelerometer;
 import plugins.accelerometer.ShakeDetect;
 ```
