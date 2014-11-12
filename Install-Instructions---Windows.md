@@ -1,15 +1,5 @@
 ### Windows
 
-This guide will get you up and running with the Game Closure
-DevKit. First, you'll download and install the DevKit, then get introduced
-to `devkit`, our command-line tool for creating new projects
-and development. Once everything is installed and ready
-to go, please read the [Hello, World! Guide](../guide/hello-world.html)
-to create your first application.
-
-
-## Prerequisites
-
 The following is a list of prequisites for running the Game Closure DevKit on Windows.
 Download the following projects and refer to the sections below for configuration tips.
 
@@ -17,7 +7,7 @@ Download the following projects and refer to the sections below for configuratio
 
 * [msysgit](http://msysgit.github.com/) (> 1.7.10)
 	* The full installer should be used since it contains the `git bash` command prompt that is needed to run `devkit` and the commands below. The default options during the installation process will work with the GC Devkit.
-* [Node.js](http://nodejs.org) (> 0.8)
+* [Node.js](http://nodejs.org) (>= 0.10)
 * [npm](https://npmjs.org/package/windows)
 * [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/)
 * [Chrome](http://www.google.com/chrome)
