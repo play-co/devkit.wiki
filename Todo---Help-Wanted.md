@@ -1,7 +1,7 @@
 WIP - This page is a work in progress. Soon this will keep an up to date list of priorities that need to be filled.
 
 Documentation - 
-- Migrate all documentation from basil to devkit.
+- Migrate all documentation from basil to devkit. https://github.com/gameclosure/doc/issues/268
 - The documentation is horrendously out of date.
 - TODO: create documentation spec (link to source at top, literate code, embedded canvas build example).
 
