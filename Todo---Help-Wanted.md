@@ -1,13 +1,14 @@
 WIP - This page is a work in progress. Soon this will keep an up to date list of priorities that need to be filled.
 
-###Documentation - 
-- Migrate all documentation from basil to devkit. https://github.com/gameclosure/doc/issues/268 (in progress)
+Documentation - 
+- Migrate all documentation from basil to devkit. (mostly done - Collin Green)
 - The documentation is horrendously out of date.
+- TODO: create documentation spec (link to source at top, literate code, embedded canvas build example).
 
 
-###Addons - 
+Addons - 
 - Addon documentation is sparse and out of date.
-- Addons need to be migrated to devkit2
+- Create place for new addons to be publicly listed
 
 
 Addon|Migrated|Tested|Docs
@@ -32,15 +33,3 @@ Apsalar|yes|yes|no
 Mixpanel|yes|yes|no
 AirPush|yes|yes|no
 AppFlood|yes|yes|no
-
-
-
-###Examples - 
-- Update the examples to devkit2
-  - [ ] Whack That Mole
-  - [ ] Runner
-  - [ ] Shooter
-  - [ ] Isometric
-  - [ ] Menu
-
-- Add the example projects to the docs
