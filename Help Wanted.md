@@ -8,7 +8,10 @@ This is a non-exhaustive list of todo items that might be good candidates for he
 ####Documentation
 - Any help updating, fixing, or otherwise improving the documentation is extremely helpful.
 
-####Modules
+####New Modules
+- Adding a module for a new social network, advertiser, or other popular third party SDK helps everyone out. Let us know if you have a new module that should be added to the list of official DevKit modules.
+
+####Module Updates/Maintenance
 - Keeping modules up to date and well documented is extremely helpful. If you are working on a module from this list, please let us know and we can add your name to help prevent duplicate work. Some modules need to be updated to the latest SDKs and converted to DevKit2, while some just need test applications or documentation. The following is a short, incomplete list of addons that definitely need help.
 
 
