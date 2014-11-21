@@ -1,0 +1,35 @@
+##Help Wanted
+
+This is a non-exhaustive list of todo items that might be good candidates for help from the community.
+
+####Issues
+- Adding reproductions or contributing pull requests for any active issues will dramatically increase the speed at which they can get resolved.
+
+####Documentation
+- Any help updating, fixing, or otherwise improving the documentation is extremely helpful.
+
+####Modules
+- Keeping modules up to date and well documented is extremely helpful. If you are working on a module from this list, please let us know and we can add your name to help prevent duplicate work. Some modules need to be updated to the latest SDKs and converted to DevKit2, while some just need test applications or documentation. The following is a short, incomplete list of addons that definitely need help.
+
+
+Module|Migrated|Has Example App|Docs
+-----|--------|------|----
+[Billing](https://github.com/gameclosure/billing)|yes|no|no
+[LocalNotify](https://github.com/gameclosure/localnotify)|yes|no|no
+[Facebook - Active Development](https://github.com/gameclosure/facebook)|in progress|no|no
+[GeoLoc](https://github.com/gameclosure/geoloc)|no|no|no
+[Accelerometer](https://github.com/gameclosure/accelerometer)|yes|yes|no
+[Ouyo](https://github.com/gameclosure/ouya)|no|no|no
+[Amplitude](https://github.com/gameclosure/amplitude)|yes|no|no
+[Chartboost](https://github.com/gameclosure/chartboost)|yes|no|no
+[Flurry](https://github.com/gameclosure/flurry)|yes|no|no
+[Mixpanel](https://github.com/gameclosure/mixpanel)|yes|no|no
+[GoogleAnalytics](https://github.com/gameclosure/googleanalytics)|yes|no|no
+[InMobi](https://github.com/gameclosure/inmobi)|no|no|no
+[JumpTap](https://github.com/gameclosure/jumptap)|no|no|no
+[Metaps](https://github.com/gameclosure/metaps)|no|no|no
+[Trademob](https://github.com/gameclosure/trademob)|no|no|no
+[AppsFlyer](https://github.com/gameclosure/appsflyer)|no|no|no
+[Apsalar](https://github.com/gameclosure/apsalar)|no|no|no
+[AirPush](https://github.com/gameclosure/airpush)|no|no|no
+[AppFlood](https://github.com/gameclosure/appflood)|no|no|no
