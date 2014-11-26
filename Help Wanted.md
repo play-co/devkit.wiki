@@ -20,7 +20,7 @@ Module|Migrated|Has Example App|Docs
 [Billing](https://github.com/gameclosure/billing)|yes|no|no
 [LocalNotify](https://github.com/gameclosure/localnotify)|yes|no|no
 [Facebook - Active Development](https://github.com/gameclosure/facebook)|in progress|no|no
-[GeoLoc](https://github.com/gameclosure/geoloc)|no|no|no
+[GeoLoc](https://github.com/gameclosure/geoloc)|yes|yes|yes
 [Accelerometer](https://github.com/gameclosure/accelerometer)|yes|yes|yes
 [Ouyo](https://github.com/gameclosure/ouya)|no|no|no
 [Amplitude](https://github.com/gameclosure/amplitude)|yes|no|no
