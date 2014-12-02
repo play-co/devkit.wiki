@@ -2,6 +2,9 @@
 
 This is a non-exhaustive list of todo items that might be good candidates for help from the community.
 
+####Module Updates for Less Common Modules
+- All of the modules in [this milestone](https://github.com/gameclosure/devkit2/milestones/Module%20Updates%202) are assumed to be unused and will not be actively worked on by the dev team. All of these are excellent candidates for demo apps and migration by the community.
+
 ####Issues
 - Adding reproductions or contributing pull requests for any active issues will dramatically increase the speed at which they can get resolved.
 
