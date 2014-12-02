@@ -36,3 +36,4 @@ Module|Migrated|Has Example App|Docs
 [Apsalar](https://github.com/gameclosure/apsalar)|no|no|no
 [AirPush](https://github.com/gameclosure/airpush)|no|no|no
 [AppFlood](https://github.com/gameclosure/appflood)|no|no|no
+[Tapjoy](https://github.com/gameclosure/tapjoy)|no|no|no
