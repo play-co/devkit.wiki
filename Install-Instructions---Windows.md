@@ -6,7 +6,7 @@ Download the following projects and refer to the sections below for configuratio
 **Web and Native Development**
 
 * [msysgit](http://msysgit.github.com/) (> 1.7.10)
-	* The full installer should be used since it contains the `git bash` command prompt that is needed to run `devkit` and the commands below. The default options during the installation process will work with the GC Devkit.
+	* The full installer should be used since it contains the `git bash` command prompt that is needed to run `devkit` and the commands below. The default options during the installation process will work with the GC Devkit. This is extremely important! You need this to execute all devkit commands!
 * [Node.js](http://nodejs.org) (>= 0.10)
 * [npm](https://npmjs.org/package/windows)
 * [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/)
@@ -82,4 +82,11 @@ global `node_modules` folder.
     npm install -g devkit
 
 ### Usage
-That's it! Run `devkit` to see the available commands.
+That's it! Run `devkit` to see the available commands. NOTE: you need to be using the git-bash prompt installed above when running all devkit commands!
+
+
+
+### Troubleshooting
+
+##### `Error: Could not import '.globals'`
+  This is usually from running `devkit` outside of the git-bash prompt. Try again using git-bash.
