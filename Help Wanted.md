@@ -20,15 +20,15 @@ This is a non-exhaustive list of todo items that might be good candidates for he
 
 Module|Migrated|Has Example App|Docs
 -----|--------|------|----
-[Billing](https://github.com/gameclosure/billing)|yes|no|no
+[Billing](https://github.com/gameclosure/billing)|yes|yes|yes
 [LocalNotify](https://github.com/gameclosure/localnotify)|yes|no|no
 [Facebook - Active Development](https://github.com/gameclosure/facebook)|in progress|no|no
 [GeoLoc](https://github.com/gameclosure/geoloc)|yes|yes|yes
 [Accelerometer](https://github.com/gameclosure/accelerometer)|yes|yes|yes
 [Ouyo](https://github.com/gameclosure/ouya)|no|no|no
-[Amplitude](https://github.com/gameclosure/amplitude)|yes|no|no
+[Amplitude](https://github.com/gameclosure/amplitude)|yes|no|yes
 [Chartboost](https://github.com/gameclosure/chartboost)|yes|no|no
-[Flurry](https://github.com/gameclosure/flurry)|yes|no|no
+[Flurry](https://github.com/gameclosure/flurry)|yes|no|yes
 [Mixpanel](https://github.com/gameclosure/mixpanel)|yes|no|no
 [GoogleAnalytics](https://github.com/gameclosure/googleanalytics)|yes|no|no
 [InMobi](https://github.com/gameclosure/inmobi)|no|no|no
