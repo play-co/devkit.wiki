@@ -11,7 +11,7 @@ Devkit2 does many things differently than the original devkit, especially in the
 
 1. `cd` into your project directory.
 
-1. Add additional dependencies to the manifest. This includes all addons and any other plugins your project is using. Ensure your dependency format matches the devkit-core one - `“depency-name”: “path-to-git-repository#tag”`. It is best practice to always use a tag for a dependency to ensure consistency across installs of your project.
+1. Add additional dependencies to the manifest. This includes all addons and any other plugins your project is using. Ensure your dependency format matches the devkit-core one - `“dependency-name”: “path-to-git-repository#tag”`. It is best practice to always use a tag for a dependency to ensure consistency across installs of your project.
 
 1. Run `devkit install`. This creates the ‘dependencies’ key in the project manifest, adds a modules folder, puts the devkit-core project inside it (and any other dependencies you specified in the previous step), and registers the project with the Devkit2 simulator.
 
