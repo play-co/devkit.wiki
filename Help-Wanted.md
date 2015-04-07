@@ -22,7 +22,7 @@ Module|Migrated|Has Example App|Docs
 -----|--------|------|----
 [Billing](https://github.com/gameclosure/billing)|yes|yes|yes
 [LocalNotify](https://github.com/gameclosure/localnotify)|yes|yes|yes
-[Facebook - Active Development](https://github.com/gameclosure/facebook)|in progress|no|no
+[Facebook](https://github.com/gameclosure/facebook)|yes|no|yes
 [GeoLoc](https://github.com/gameclosure/geoloc)|yes|yes|yes
 [Accelerometer](https://github.com/gameclosure/accelerometer)|yes|yes|yes
 [Ouya](https://github.com/gameclosure/ouya)|no|no|no
