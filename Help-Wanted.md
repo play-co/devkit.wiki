@@ -25,7 +25,7 @@ Module|Migrated|Has Example App|Docs
 [Facebook - Active Development](https://github.com/gameclosure/facebook)|in progress|no|no
 [GeoLoc](https://github.com/gameclosure/geoloc)|yes|yes|yes
 [Accelerometer](https://github.com/gameclosure/accelerometer)|yes|yes|yes
-[Ouyo](https://github.com/gameclosure/ouya)|no|no|no
+[Ouya](https://github.com/gameclosure/ouya)|no|no|no
 [Amplitude](https://github.com/gameclosure/amplitude)|yes|no|yes
 [Chartboost](https://github.com/gameclosure/chartboost)|yes|no|no
 [Flurry](https://github.com/gameclosure/flurry)|yes|no|yes
