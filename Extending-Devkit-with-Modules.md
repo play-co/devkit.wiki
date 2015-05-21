@@ -40,7 +40,7 @@ debugger extension
 The `debugger` extension should implement a `getMiddleware` function that returns middleware for the `debugger` (the outer window of the simulator) and, optionally, middleware for the `simulator` (the client iframe).
 
  - `debugger` middleware is mounted at `/api/modules/[app-key]/[module-name]/`.  When the debugger loads, an iframe will be created for each module that registers `simulator` middleware.
- - `simulator` middleware is mounted at `/apps/[app-key]/modules/[module-name]/`.  When the simulator loads, all modules that defined a `simulator` middleware will be available in a list at `CONFIG.simulator.modules` and can also be imported directly by name (e.g. `import [module-name]`).  During load time, each simulator module is loaded in a `try-catch` and if the `module` provides an `onLaunch` function, it will be executed.  The `onLaunch` function can return a `Promise` if it wants to block the load of the client, though all `Promise`s will timeout after 5 seconds regardless of whether they are resolved.  Load of the client will continue regardless of whether the Promise rejects or resolves.
+ - `simulator` middleware is mounted at `/apps/[app-key]/modules/[module-name]/`.  
 
 Example for hosting static content to the simulator:
 ```
@@ -50,3 +50,15 @@ exports.getMiddleware = function (api, app) {
   };
 };
 ```
+
+simulator extension
+-------------------
+
+When the simulator loads, all modules that defined a `simulator` extension will be available in a list at `CONFIG.simulator.modules` and can also be imported directly by name (e.g. `import [module-name]`).
+
+The default load time process, defined by `launchClient.js`, for the simulator only, is:
+
+ - each simulator module is loaded in a `try-catch`
+ - if the module provides an `onLaunch` function, it will be executed
+ - if the `onLaunch` function returns a Promise, load of the game will be blocked on the Promise for up to 5 seconds.  Load of the client will continue regardless of whether the Promise rejects or resolves.
+
